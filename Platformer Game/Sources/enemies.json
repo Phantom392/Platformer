@@ -1,0 +1,42 @@
+[
+    {
+        "name": 1,
+        "type": "normal",
+        "universalX": 500,
+        "universalY": 0,
+        "screenX": null,
+        "screenY": null,
+        "height": 20,
+        "width": 20,
+        "grounded": false,
+        "yv": 0,
+        "xv": 0,
+        "prevX": 0,
+        "prevY": 0,
+        "range": 400,
+        "chaseRange": 1000,
+        "sawPlayer": false,
+        "maxSpeed": 4.5,
+        "pathway": []
+    },
+    {
+        "name": 2,
+        "type": "normal",
+        "universalX": -100,
+        "universalY": 200,
+        "screenX": null,
+        "screenY": null,
+        "height": 20,
+        "width": 20,
+        "grounded": false,
+        "yv": 0,
+        "xv": 0,
+        "prevX": 0,
+        "prevY": 0,
+        "range": 400,
+        "chaseRange": 1000,
+        "sawPlayer": false,
+        "maxSpeed": 4.5,
+        "pathway": []
+    }
+]
